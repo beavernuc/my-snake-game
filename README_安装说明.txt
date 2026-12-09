@@ -1,20 +1,17 @@
-# 贪吃蛇 iPhone 版
+贪吃蛇 V2（修正版）
 
-## 文件
-- `index.html`：游戏本体
-- `manifest.webmanifest`、`sw.js`、`icons/`：添加到主屏幕及离线缓存所需文件
+本版改进：
+- iPhone 方向键改为 click/touch 兼容事件，解决触屏方向输入可能不响应的问题
+- 开始前有明确准备界面，不会自动开始
+- 蛇从棋盘中间出发，速度放慢
+- 支持方向键、棋盘滑动、暂停、继续、重新开始
+- 处理蛇尾格碰撞判定；得分与最高纪录保存
+- 更新离线缓存版本为 snake-game-v2
 
-## iPhone 安装方式（推荐：免费 GitHub Pages）
-iOS 的“添加到主屏幕”需要一个 HTTPS 网页地址；仅把 HTML 下载到“文件”App 通常不能完整安装成独立网页 App。
-
-1. 在电脑上解压 `iphone_snake_game.zip`。
-2. 登录 https://github.com/ 并创建一个公开仓库，例如 `my-snake-game`。
-3. 在仓库中选择 **Add file → Upload files**，上传解压后的全部内容（上传 `index.html`、`manifest.webmanifest`、`sw.js` 和 `icons` 文件夹，不要只上传 ZIP）。
-4. 选择 **Commit changes**。
-5. 打开仓库 **Settings → Pages**；在 **Build and deployment** 中选择 **Deploy from a branch**，Branch 选 `main`，文件夹选 `/(root)`，保存。
-6. 等待 Pages 发布完成，网址通常是 `https://你的GitHub用户名.github.io/my-snake-game/`。
-7. 用 iPhone 的 **Safari** 打开这个网址。点底部“分享”按钮 → **添加到主屏幕** → 确认“打开为网页 App”（若出现）→ 添加。
-8. 首次打开时保持联网片刻，让游戏资源缓存完成；之后可离线启动。
-
-## 直接试玩
-电脑或手机浏览器打开 `index.html` 也可试玩（部分浏览器会限制本地文件的 PWA 功能）。iPhone 推荐用上面的 HTTPS 安装方式。
+更新到已有 GitHub 仓库：
+1. 解压 ZIP。
+2. 打开 https://github.com/beavernuc/my-snake-game
+3. 逐个打开 index.html、manifest.webmanifest、sw.js，点击铅笔 Edit，再全选替换为新版对应文件内容，Commit changes。
+   或者更简单：Code 页面 → Add file → Upload files，把新版全部文件拖入；GitHub 会提示同名文件更新，提交即可。
+4. 保持 Settings → Pages 为 main / (root)。
+5. iPhone Safari 重新打开 https://beavernuc.github.io/my-snake-game/ 。如果仍显示旧版，关闭桌面网页 App，从 Safari 打开并刷新；必要时删除旧桌面图标后重新“添加到主屏幕”。
